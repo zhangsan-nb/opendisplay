@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.31.0](https://github.com/zhangsan-nb/opendisplay/compare/v1.30.3...v1.31.0) (2026-12-01)
+
+
+### Features
+
+* **web:** replace the demo section with a wall of love ([#537](https://github.com/zhangsan-nb/opendisplay/issues/537)) ([df65202](https://github.com/zhangsan-nb/opendisplay/commit/df65202ead1009e6d65ebebbf1f2f54abb95c808))
+
+
+### Bug Fixes
+
+* **linux:** update FFmpeg bindings for FFmpeg 9.1 ([#510](https://github.com/zhangsan-nb/opendisplay/issues/510)) ([fd5076e](https://github.com/zhangsan-nb/opendisplay/commit/fd5076e3d0d20b08a1798c6b2d364400e3f056f7))
+* **mac:** declare a portrait size macOS honours for the virtual display ([#500](https://github.com/zhangsan-nb/opendisplay/issues/500)) ([8568e18](https://github.com/zhangsan-nb/opendisplay/commit/8568e1810e798532622b1e56dd9e17148f401eee))
+* **mac:** stop leaking an encoder session on every capture recovery ([#522](https://github.com/zhangsan-nb/opendisplay/issues/522)) ([3897251](https://github.com/zhangsan-nb/opendisplay/commit/389725117f2ebc71ae5141fcb87a928ac4cd8a30))
+* restore analytics on new service domain ([#511](https://github.com/zhangsan-nb/opendisplay/issues/511)) ([7f61aeb](https://github.com/zhangsan-nb/opendisplay/commit/7f61aeb619a93c3a5b310107cdd7029c8708e433))
+
 ## [1.30.3](https://github.com/peetzweg/opendisplay/compare/v1.30.2...v1.30.3) (2026-11-14)
 
 
